@@ -12,3 +12,4 @@ tags: ["Code/Lib", "App"]
 | [GenL](https://github.com/scatterer/GenL) | A fitting tool for X-ray diffraction data on single crystal films. | Code/Lib, App |
 | [arpespythontools](https://github.com/pranabdas/arpespythontools) | Explore, analyze, and visualize Angle-Resolved Photoemission Spectroscopy (ARPES) data. | Code/Lib |
 | [quantem](https://github.com/electronmicroscopy/quantem) | GPU-accelerated toolkit for quantitative transmission electron microscopy (TEM/STEM) analysis, ptychographic phase retrieval, and multidimensional 4D-STEM processing. | Code/Lib |
+| [PtyRAD](https://github.com/chiahao3/ptyrad) | A PyTorch-based framework for electron ptychographic reconstruction using automatic differentiation and multi-parameter optimization. | Code/Lib |
