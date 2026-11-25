@@ -25,3 +25,5 @@ tags: ["Code/Lib", "App"]
 | [Symmetr](https://github.com/zeleznyj/symmetr) | Determination of symmetry properties for magnetic and nonmagnetic crystals. | Code/Lib |
 | [XCP](https://xcp.hzdr.de/) | Web-based tool for predicting cleavable planes and exfoliable 2D materials from crystal structures. | App |
 | [XtalOpt](https://github.com/xtalopt/XtalOpt) | Crystal structure prediction using a multi-objective variable-composition evolutionary algorithm for global optimization. | Code/Lib |
+| [PyDislocDyn](https://github.com/dblaschke-LANL/PyDislocDyn) | Python software suite for dislocation dynamics, continuum mechanics, and dislocation drag calculations across crystal symmetries. | Code/Lib |
+| [moyo](https://github.com/spglib/moyo) | Fast, robust library and Python interface (`moyopy`) for crystal symmetry analysis written in Rust. | Code/Lib |
