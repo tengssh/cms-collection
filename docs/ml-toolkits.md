@@ -44,3 +44,4 @@ tags: ["Code/ML", "Code/Lib", "Code/WF", "App"]
 | [vesin](https://github.com/luthaf/vesin) | Fast, lightweight neighbor list library for atomistic systems, geometric machine learning, and molecular simulations. | Code/Lib, Code/ML |
 | [torch-pme](https://github.com/lab-cosmo/torch-pme) | Differentiable implementation of particle-mesh and Ewald summation methods for long-range interactions in PyTorch. | Code/Lib, Code/ML |
 | [cuPotential](https://github.com/NVIDIA/cuPotential) | CUDA-X library and OpenMM plugin for GPU-accelerated computation of molecular interactions and force field potentials in atomistic simulations. | Code/Lib, Code/ML |
+| [crystALL](https://github.com/PhasesResearchLab/crystALL) | Data-driven crystal structure prediction and ergodic candidate ensemble discovery beyond the convex hull (`crystall-search` on PyPI). | Code/Lib, Code/ML |
