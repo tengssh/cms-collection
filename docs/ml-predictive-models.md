@@ -10,6 +10,7 @@ tags: ["Code/ML", "Code/Lib", "App"]
 | [Amp](https://amp.readthedocs.io/en/latest/) | Atomistic machine-learning package for interatomic potential construction. | Code/ML, Code/Lib |
 | [DeepModeling](https://deepmodeling.com/) | Open-source platform and community registry for AI-assisted molecular simulations. | App, Code/ML |
 | [DeePMD-kit](https://github.com/deepmodeling/deepmd-kit) | Deep learning package for many-body potential energy representation and molecular dynamics. | Code/ML, Code/Lib |
+| [deepmd-lr](https://github.com/AM3GroupHub/deepmd-lr) | Long-range electrostatic and Coulombic interaction patch for DeePMD-kit interatomic potentials. | Code/ML, Code/Lib |
 | [SchNetPack](https://github.com/atomistic-machine-learning/schnetpack) | Deep neural networks for atomistic systems. | Code/ML, Code/Lib |
 | [FieldSchNet](https://github.com/atomistic-machine-learning/field_schnet) | Neural network predicting atomic forces and electric field properties. | Code/ML, Code/Lib |
 | [MALA](https://mala-project.github.io/mala/) | Materials learning algorithms framework combining machine learning and density functional theory. | Code/ML, Code/Lib |
@@ -109,3 +110,5 @@ tags: ["Code/ML", "Code/Lib", "App"]
 | [mcv2v-cGAN](https://mcv2v-cgan.nipne.ro/) | Electronic charge density prediction using conditional generative adversarial networks (GANs) to accelerate SIESTA DFT calculations for organic molecules. | App, Code/ML |
 | [TugaFF](https://github.com/ppdebreuck/tuga-ff) | Universal graph transformer interatomic potential and ASE calculator for predicting crystal energy, forces, and stress tensors across ambient and high-pressure regimes. | Code/ML, Code/Lib |
 | [UnIPH](https://github.com/Moon-ki8/UnIPH) | Unified learning of interatomic potentials and tight-binding Hamiltonians using equivariant graph neural networks (GNNs). | Code/ML, Code/Lib |
+| [PINN-Phase](https://github.com/SFETNI/PINN-Phase) | Physics-informed neural network time integrator for curvature-driven multiphase-field and polycrystalline microstructure evolution. | Code/ML, Code/Sim |
+| [Tersoff-NN](https://doi.org/10.5281/zenodo.23290766) | Hybrid machine-learned bond-order interatomic potential, neural network models, and reference dataset for silicon. | Code/ML, Code/Lib, Data |
