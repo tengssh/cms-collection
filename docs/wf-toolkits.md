@@ -84,6 +84,7 @@ tags: ["Code/WF", "Code/Sim", "Code/ML", "App", "List"]
 | [MDCrow](https://github.com/ur-whitelab/MDCrow) | Large Language Model (LLM) agent toolset for automating system setup, simulation execution, and trajectory analysis in molecular dynamics. | Code/WF, Code/ML |
 | [aMACEing_toolkit](https://github.com/jhaens/amaceing_toolkit) | Python package for creating, post-processing, and evaluating quantum chemical calculations for CP2K and machine learning interatomic potentials (MLIPs) including MACE-torch, MatterSim, SevenNet, ORB, and Grace. | Code/WF, Code/Lib, Code/ML |
 | [MatOS](https://github.com/DingyangLyu/MatOS) | Agent operating system for materials research, with a layered scientific asset graph, stateful adaptive workflows, and evidence-driven asset evolution. | Code/WF, Code/ML |
+| [VQkit](https://www.vqkit.com/) | Unified interface and automation toolkit for input generation, structural conversion, and post-processing across VASP and Quantum ESPRESSO. | Code/WF, Code/Lib |
 
 ## Model Context Protocol (MCP) & Skills
 
