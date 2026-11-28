@@ -17,7 +17,10 @@ tags: ["Code/ML", "Code/Lib", "Code/WF", "App"]
 | [mist](https://github.com/schwallergroup/mist) | Data processing, pre-training, and reinforcement learning scripts for developing chemical reasoning models. | Code/ML, Code/Lib |
 | [HDP_UMAP_Explorer](https://github.com/Luccerboi/HDP_UMAP_Explorer) | Interactive UMAP visualization workflow for exploring electronic and structural properties of halide double perovskites. | App, Code/ML |
 | [FairChem](https://github.com/facebookresearch/fairchem) | Machine learning methods and datasets for computational chemistry. | Code/Lib, Code/ML |
-| [Metatensor](https://metatensor.org/) | Toolkit and ecosystem for tensor operations and machine learning in atomistic modeling. | Code/Lib, Code/ML |
+| [metatensor](https://github.com/metatensor/metatensor) | Self-describing sparse tensor data format and core library of [the metatensor ecosystem](https://metatensor.org/) for atomistic machine learning and beyond. | Code/Lib, Code/ML |
+| [metatrain](https://github.com/metatensor/metatrain) | Train, fine-tune, and manipulate machine learning models for atomistic systems in [the metatensor ecosystem](https://metatensor.org/). | Code/Lib, Code/ML |
+| [metatomic](https://github.com/metatensor/metatomic) | Interface in [the metatensor ecosystem](https://metatensor.org/) for using atomistic machine learning models across simulation engines, including the metatomic-enabled version of LAMMPS ([metatensor/lammps](https://github.com/metatensor/lammps)). | Code/Lib, Code/ML |
+| [featomic](https://github.com/metatensor/featomic) | Computing representations for atomistic machine learning in [the metatensor ecosystem](https://metatensor.org/). | Code/Lib, Code/ML |
 | [chipsff](https://github.com/usnistgov/chipsff) | Evaluation framework for universal machine learning force fields. | Code/Lib, Code/ML |
 | [ALCHEMI Toolkit](https://github.com/NVIDIA/nvalchemi-toolkit) | Developer toolkit for accelerating training and inference of artificial intelligence models in chemistry and materials science. | Code/Lib, Code/ML |
 | [ALCHEMI Toolkit-Ops](https://github.com/NVIDIA/nvalchemi-toolkit-ops) | GPU-optimized batch primitives and kernels for neighbor list computation, electrostatics, dispersion, and molecular dynamics in atomistic simulations. | Code/Lib, Code/ML |
