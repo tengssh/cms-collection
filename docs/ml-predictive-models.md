@@ -112,3 +112,4 @@ tags: ["Code/ML", "Code/Lib", "App"]
 | [UnIPH](https://github.com/Moon-ki8/UnIPH) | Unified learning of interatomic potentials and tight-binding Hamiltonians using equivariant graph neural networks (GNNs). | Code/ML, Code/Lib |
 | [PINN-Phase](https://github.com/SFETNI/PINN-Phase) | Physics-informed neural network time integrator for curvature-driven multiphase-field and polycrystalline microstructure evolution. | Code/ML, Code/Sim |
 | [Tersoff-NN](https://doi.org/10.5281/zenodo.23290766) | Hybrid machine-learned bond-order interatomic potential, neural network models, and reference dataset for silicon. | Code/ML, Code/Lib, Data |
+| [TransPolymer](https://github.com/ChangwenXu98/TransPolymer) | A Transformer-based language model in PyTorch for polymer property predictions from polymer SMILES sequences. | Code/ML, Code/Lib |
