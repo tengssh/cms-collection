@@ -90,3 +90,4 @@ tags: ["Code/Sim", "Code/WF", "Code/Lib", "Code/ML", "App"]
 | [WEST](https://github.com/west-code-development/West) | Massively parallel electronic structure and excited-state calculations using many-body perturbation theory (GW, BSE, TDDFT) without empty states. | Code/Sim |
 | [CASINO](https://vallico.net/casinoqmc/) | Quantum Monte Carlo software for electronic structure calculations of atoms, molecules, and solids using variational and diffusion Monte Carlo. | Code/Sim |
 | [MOOSE](https://mooseframework.inl.gov/) | Parallel finite element framework for coupled multiphysics and multiscale simulations. | Code/Sim, Code/Lib |
+| [TB2J](https://github.com/mailhexu/TB2J) | Python package for computing magnetic interaction parameters (exchange, anisotropic exchange, and Dzyaloshinskii-Moriya interactions) from DFT and Wannier/tight-binding (TB) Hamiltonians. | Code/Lib, Code/Sim |
