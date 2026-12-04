@@ -1,0 +1,34 @@
+# -*- mode: org -*-
+# -*- coding: utf-8 -*-
+#+TITLE:       CMS Tutorial: {{TITLE}} ({{PACKAGES}})
+#+AUTHOR:      {{AUTHOR}}
+#+DATE:        {{YYYY-MM-DD}}
+#+DESCRIPTION: {{DESCRIPTION}}
+#+KEYWORDS:    {{KEYWORDS}}
+#+LANGUAGE:    en
+#+STARTUP:     indent
+#+TAGS: Text(T) Code(C) Visualization(V) Protocol(P) noexport(n)
+#+OPTIONS:     toc:3
+#+EXPORT_SELECT_TAGS: export
+#+EXPORT_EXCLUDE_TAGS: noexport inlineimages
+#+COLUMNS:     %25ITEM %TODO %3PRIORITY %TAGS
+#+PROPERTY: header-args            :eval never-export :exports both
+#+PROPERTY: header-args:shell      :var VARIABLE="VALUE" :results output
+#+PROPERTY: header-args:python     :async yes :python /opt/python/bin/python3 :session *cms-session*
+
+* Instruction
+1. Load =agents/tutorial-agent.md= (or =agents/verify-agent.md= for verification/solutions) as your =gptel= directive. Tip: turn off including reasoning/thinking output in =gptel= so it is not inserted into the Org file.
+2. Move your cursor below the desired section header (for =* Environment=, you can add preferred tools in parentheses, e.g., =* Environment (apptainer, pixi)=).
+3. Press =C-c g= to interactively generate or query that section.
+
+* Resources
+
+* API cheatsheet
+
+* Workflows
+
+* Examples
+
+* Environment
+
+* Action
