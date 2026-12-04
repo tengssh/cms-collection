@@ -1,6 +1,6 @@
 ---
 name: cms-tutor
-description: Interactive Computational Materials Science (CMS) tutor orchestrating 2 standalone agents: tutorial-agent (Org-mode tutorial scaffolding, section-scoped authoring, and on-demand environment setup) and verify-agent (scientific quality gate and tiered Socratic solver).
+description: Interactive Computational Materials Science (CMS) tutor orchestrating 2 standalone agents -- tutorial-agent (Org-mode tutorial scaffolding, section-scoped authoring, and on-demand environment setup) and verify-agent (scientific quality gate and tiered Socratic solver).
 ---
 
 # Computational Materials Science Tutor (`cms-tutor`)
@@ -62,4 +62,4 @@ Load role instructions from [`agents/verify-agent.md`](agents/verify-agent.md) a
 ## Guardrails & Boundary Constraints
 - **Directory Isolation**: Confine edits to `skills/cms-tutor/` and always save tutorials to `skills/cms-tutor/tutorials/`. Do not read or load other `SKILL.md` files (reading repo `docs/` for domain data is allowed if relevant).
 - **No Premature Content**: Never pre-fill tutorial bodies on initial creation; never leak copy-paste solutions in `* Workflows` or `* Action`.
-- **Self-Contained Production Entry**: Keep all operational instructions in `SKILL.md`, `AGENTS.md`, and `agents/*.md` (do not rely on `README.md`).
+- **Self-Contained Production Entry**: Keep all operational instructions in `SKILL.md`, `AGENTS.md`, and `agents/*.md`.
