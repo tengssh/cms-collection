@@ -15,6 +15,7 @@ tags: ["Data", "App"]
 | [DataScribe.Cloud](https://datascribe.cloud/) | An AI-powered platform hosted by the Materials Science Department of Texas A&M University, accessible via [DataScribe Python API](https://github.com/DataScribe-Cloud/datascribe_api). | Data, App |
 | [Open Databases Integration for Materials Design (OPTIMADE)](https://www.optimade.org/) | A consortium-driven REST API standard for the interoperability of materials databases. | App, Data |
 | [MatPortal](https://matportal.org/) | Ontology repository and web platform for materials science, providing tools for ontology search, visualization, annotation, and mapping. | Data, App |
+| [Materials Data Facility (MDF)](https://www.materialsdatafacility.org/) | A cloud-hosted data repository and platform for publishing, discovering, and accessing large-scale materials science datasets, supporting data-intensive and ML-ready applications. | Data, App |
 
 ## Ontologies & metadata standards
 
