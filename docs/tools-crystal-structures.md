@@ -10,6 +10,7 @@ tags: ["Code/Lib", "App"]
 | :--------- | :---------- | :--- |
 | [Open Visualization Tool (OVITO)](https://www.ovito.org/) | A visualization tool for particle-based simulations. | Code/Lib, App |
 | [Visualization for Electronic and STructural Analysis (VESTA)](https://www.jp-minerals.org/vesta/en/) | A visualization tool for electron densities and crystal morphologies. | App |
+| [CrysViz](https://github.com/CrysViz/crysviz) | Light-weight browser-based crystal structure visualisation and analysis with on-device rendering ([CrysViz](https://crysviz.org/)). | Code/Lib, App |
 | [Atomsk](https://atomsk.univ-lille.fr/) | A command-line program tool to generate structure files for atomic-scale simulations. | Code/Lib |
 | [cif2cell](https://github.com/torbjornbjorkman/cif2cell) | A Python package to create structures for electronic structure calculations. | Code/Lib |
 | [PyXtal](https://github.com/MaterSim/PyXtal) | A Python package for atomic and molecular crystals. | Code/Lib |
