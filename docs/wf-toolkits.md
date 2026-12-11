@@ -27,7 +27,7 @@ tags: ["Code/WF", "Code/Sim", "Code/ML", "App", "List"]
 | [Atomic Simulation Recipes (ASR)](https://gitlab.com/asr-dev/asr) | Workflow framework based on the Atomic Simulation Environment for running materials simulations. | Code/WF |
 | [PyCDT](https://github.com/mbkumar/pycdt) | Python toolkit to automate the setup and analysis of defect calculations in solids. | Code/WF |
 | [AlphaMat](https://www.aimslab.cn/#/alphamat) | Artificial intelligence platform integrating data analysis and modeling functions for materials property prediction. | App, Code/ML, Code/Sim |
-| [DIAMOND](https://diamond-diadem.github.io/en/) | Digital infrastructure platform linking simulation, database management, and artificial intelligence for emerging materials. | App, Code/WF, Code/Sim |
+| [DIAMOND](https://diamond-diadem.github.io/en/) | Data management and Infrastructures for Artificial intelligence, Modelling, Optimization and Numerical Design (DIAMOND) combining GNU Guix reproducible environments, Apptainer/Singularity containers, automated high-throughput simulation workflows (GRICAD), machine-learning interatomic potentials, and experimental/simulation databases (TGCC). | App, Code/WF, Code/Sim, Code/ML |
 | [DigAuto](https://www.digauto.org/) | Artificial intelligence platform integrating density functional theory databases and machine learning interatomic potentials. | App, Code/WF, Code/Sim |
 | [BlackDynamite](https://gitlab.com/blackdynamite/blackdynamite) | Python framework for managing and executing parametric studies and high-throughput workflows. | Code/WF |
 | [Chemify](https://www.chemify.io/) | Digitized chemistry platform automating molecular design and chemical synthesis using robotics and artificial intelligence. (commercial) | App, Code/WF |
