@@ -18,3 +18,4 @@ tags: ["Code/Lib", "App"]
 | [XDecomposer](https://github.com/Licht0812/XDecomposer) | Deep learning framework for prior-free whole-pattern multiphase X-ray diffraction (XRD) decomposition and identification. | Code/Lib, Code/ML |
 | [PowderLine](https://github.com/NSLS2/PowderLine) | Automated powder X-ray diffraction (XRD) analysis and high-throughput data processing workflows. | Code/Lib |
 | [GALAXI](https://galaxi-xrd.com/) | Machine learning framework and web platform for automated multiphase identification from powder X-ray diffraction (XRD) data. | App, Code/ML |
+| [SPADE](https://github.com/Xiangwen-Wang/Raman_project) | Spike-aware framework for cross-modal Raman–structure retrieval and budget-efficient discovery of two-dimensional crystals. | Code/Lib, Code/ML |
