@@ -19,3 +19,4 @@ tags: ["Code/Lib", "App"]
 | [PowderLine](https://github.com/NSLS2/PowderLine) | Automated powder X-ray diffraction (XRD) analysis and high-throughput data processing workflows. | Code/Lib |
 | [GALAXI](https://galaxi-xrd.com/) | Machine learning framework and web platform for automated multiphase identification from powder X-ray diffraction (XRD) data. | App, Code/ML |
 | [SPADE](https://github.com/Xiangwen-Wang/Raman_project) | Spike-aware framework for cross-modal Raman–structure retrieval and budget-efficient discovery of two-dimensional crystals. | Code/Lib, Code/ML |
+| [pynxtools](https://github.com/FAIRmat-NFDI/pynxtools) | Python package and plugin ecosystem for converting experimental characterization data and electronic lab notebook (ELN) metadata into FAIR NeXus/HDF5 files. | Code/Lib |
