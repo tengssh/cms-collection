@@ -38,6 +38,7 @@ tags: ["Data/Exp", "Data/Comp", "App"]
 | [Precursor Genome](https://github.com/lauren-walters/precursor-genome) | Experimental dataset of 1,035 pairwise solid-state ceramic synthesis reactions generated autonomously by the A-Lab, including precursor parameters, heating profiles, XRD patterns, and Rietveld refinement outcomes. | Data/Exp |
 | [Mineralogy Database](https://webmineral.com/) | A comprehensive database of mineral species containing crystallography, chemical composition, physical and optical properties, and X-ray powder diffraction data. | Data/Exp, App |
 | [emdatabase](https://electronmicroscopy.github.io/emdatabase/) | Repository and download portal for curated electron microscopy (EM) datasets, 4D-STEM benchmarks, and machine learning model weights. | Data/Exp, App |
+| [Superconductor Database](http://isspfml.cn/) | Literature-extracted database cataloging superconducting materials, critical temperatures, crystal structures, and synthesis conditions across superconductor families. | Data/Exp, App |
 
 ## Computational data
 
@@ -93,3 +94,4 @@ tags: ["Data/Exp", "Data/Comp", "App"]
 | [Active Thermochemical Tables (ATcT)](https://atct.anl.gov/) | A specialized database using the Thermochemical Network (TN) approach to combine experimental and state-of-the art theoretical data into highly reliable thermodynamic values. | Data, App |
 | [Hydrogen Materials—Advanced Research Consortium (HyMARC)](https://datahub.hymarc.org/) | A data hub for solid-state hydrogen storage research, including experimental and computational datasets. | Data, App |
 | [NIH 3D](https://3d.nih.gov/) | Open repository and interactive platform for 3D biomolecular models derived from PDB, EMDB, AlphaFold, and PubChem for visualization, VR/AR, and 3D printing. | Data, App |
+| [DefectLevelDB](https://defectleveldb.defect-informatics.org/defectleveldb/) | Literature-mined database of semiconductor point defect energy levels combining DFT calculations and experimental measurements. | Data, App |
