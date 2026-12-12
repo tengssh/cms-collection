@@ -85,6 +85,8 @@ tags: ["Code/WF", "Code/Sim", "Code/ML", "App", "List"]
 | [aMACEing_toolkit](https://github.com/jhaens/amaceing_toolkit) | Python package for creating, post-processing, and evaluating quantum chemical calculations for CP2K and machine learning interatomic potentials (MLIPs) including MACE-torch, MatterSim, SevenNet, ORB, and Grace. | Code/WF, Code/Lib, Code/ML |
 | [MatOS](https://github.com/DingyangLyu/MatOS) | Agent operating system for materials research, with a layered scientific asset graph, stateful adaptive workflows, and evidence-driven asset evolution. | Code/WF, Code/ML |
 | [VQkit](https://www.vqkit.com/) | Unified interface and automation toolkit for input generation, structural conversion, and post-processing across VASP and Quantum ESPRESSO. | Code/WF, Code/Lib |
+| [VQViP](https://www.vqvip.org/) | Visualization, electronic structure plotting, and simulation analysis platform for VASP and Quantum ESPRESSO. | App, Code/Lib, Code/WF |
+| [ORCHID-SAGE](https://github.com/orchid-calphad/orchid-sage) | Standard, validation schemas, and tools (including an MCP server) for reproducible CALPHAD thermodynamic assessments. | Code/Lib, Code/WF |
 
 ## Model Context Protocol (MCP) & Skills
 
