@@ -114,3 +114,4 @@ tags: ["Code/ML", "Code/Lib", "App"]
 | [Tersoff-NN](https://doi.org/10.5281/zenodo.23290766) | Hybrid machine-learned bond-order interatomic potential, neural network models, and reference dataset for silicon. | Code/ML, Code/Lib, Data |
 | [TransPolymer](https://github.com/ChangwenXu98/TransPolymer) | A Transformer-based language model in PyTorch for polymer property predictions from polymer SMILES sequences. | Code/ML, Code/Lib |
 | [ALIGNN](https://github.com/atomgptlab/alignn) | Atomistic Line Graph Neural Network framework for materials property prediction, force fields (ALIGNN-FF), and crystal structure prediction. | Code/ML, Code/Lib |
+| [mlip-3-gpu](https://github.com/Masvelll/mlip-3-gpu) | CUDA-accelerated MLIP-3 implementation for Moment Tensor Potential (MTP) training and molecular dynamics in LAMMPS. | Code/ML, Code/Lib |
