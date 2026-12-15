@@ -87,6 +87,8 @@ tags: ["Code/WF", "Code/Sim", "Code/ML", "App", "List"]
 | [VQkit](https://www.vqkit.com/) | Unified interface and automation toolkit for input generation, structural conversion, and post-processing across VASP and Quantum ESPRESSO. | Code/WF, Code/Lib |
 | [VQViP](https://www.vqvip.org/) | Visualization, electronic structure plotting, and simulation analysis platform for VASP and Quantum ESPRESSO. | App, Code/Lib, Code/WF |
 | [ORCHID-SAGE](https://github.com/orchid-calphad/orchid-sage) | Standard, validation schemas, and tools (including an MCP server) for reproducible CALPHAD thermodynamic assessments. | Code/Lib, Code/WF |
+| [python-workflow-definition](https://github.com/pythonworkflow/python-workflow-definition) | Standardized workflow exchange and interoperability format for Python-based workflow management systems including AiiDA, jobflow, and pyiron. | Code/WF, Code/Lib |
+| [exa-amd](https://github.com/ML-AMD/exa-amd) | [Parsl](https://parsl-project.org/)-based high-performance workflow framework accelerating functional materials discovery by integrating AI/ML models, databases, DFT calculations, and structure prediction on HPC and GPU systems. | Code/WF, Code/ML, Code/Sim |
 
 ## Model Context Protocol (MCP) & Skills
 
