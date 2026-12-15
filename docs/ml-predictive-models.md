@@ -115,3 +115,4 @@ tags: ["Code/ML", "Code/Lib", "App"]
 | [TransPolymer](https://github.com/ChangwenXu98/TransPolymer) | A Transformer-based language model in PyTorch for polymer property predictions from polymer SMILES sequences. | Code/ML, Code/Lib |
 | [ALIGNN](https://github.com/atomgptlab/alignn) | Atomistic Line Graph Neural Network framework for materials property prediction, force fields (ALIGNN-FF), and crystal structure prediction. | Code/ML, Code/Lib |
 | [mlip-3-gpu](https://github.com/Masvelll/mlip-3-gpu) | CUDA-accelerated MLIP-3 implementation for Moment Tensor Potential (MTP) training and molecular dynamics in LAMMPS. | Code/ML, Code/Lib |
+| [QHFlow2](https://github.com/seongsukim-ml/QHFlow2) | SO(2)-equivariant machine learning Hamiltonian framework predicting DFT Kohn–Sham Hamiltonians, electron densities, energies, and forces from molecular geometry. | Code/ML, Code/Lib |
