@@ -43,3 +43,4 @@ tags: ["Code/Lib", "Code/Sim", "App"]
 | [kALDo](https://github.com/nanotheorygroup/kaldo) | Anharmonic lattice dynamics and thermal transport calculations in crystals and amorphous materials using Boltzmann transport and Quasi-Harmonic Green-Kubo methods. | Code/Lib |
 | [PythMPG](https://github.com/pythmpg/pythmpg) | Python tools for analyzing symmetry-allowed tensor properties of all 122 magnetic point groups using Jahn symbols. | Code/Lib |
 | [PhaseGraph](https://github.com/KeyuanLai/PhaseGraph) | Framework for extracting phase-region networks from phase diagram images and comparing their structure. | Code/Lib |
+| [AutoDock](https://autodock.scripps.edu/) | Suite of automated molecular docking tools for predicting how small molecules bind to receptors of known 3D structure. | Code/Sim, Code/Lib |
