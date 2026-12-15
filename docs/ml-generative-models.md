@@ -52,3 +52,5 @@ tags: ["Code/ML", "Code/Lib", "Code/WF"]
 | [CatDiT](https://github.com/doouv/CatDiT) | Latent diffusion transformer for multi-property conditioned inverse design of heterogeneous catalysts. | Code/ML, Code/Lib |
 | [Ab-PXRD-Solver](https://github.com/MaterSim/Ab-PXRD-Solver) | Automated crystal structure generation and determination pipeline from powder X-ray diffraction (PXRD) patterns and chemical formulas. | Code/ML, Code/Lib |
 | [GLASS](https://github.com/henk789/glass) | All-atom crystal generation framework combining global latent autoencoding with slot-based set decoding and latent flow generative models. | Code/ML, Code/Lib |
+| [RFdiffusion](https://github.com/RosettaCommons/RFdiffusion) | Diffusion-based generative model for de novo protein structure and binder design. | Code/ML, Code/Lib |
+| [Boltz](https://github.com/jwohlwend/boltz) | Biomolecular interaction model for predicting 3D structures of proteins, nucleic acids, and ligand complexes. | Code/ML, Code/Lib |
