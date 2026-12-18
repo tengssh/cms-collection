@@ -20,3 +20,5 @@ tags: ["Code/Lib", "App"]
 | [GALAXI](https://galaxi-xrd.com/) | Machine learning framework and web platform for automated multiphase identification from powder X-ray diffraction (XRD) data. | App, Code/ML |
 | [SPADE](https://github.com/Xiangwen-Wang/Raman_project) | Spike-aware framework for cross-modal Raman–structure retrieval and budget-efficient discovery of two-dimensional crystals. | Code/Lib, Code/ML |
 | [pynxtools](https://github.com/FAIRmat-NFDI/pynxtools) | Python package and plugin ecosystem for converting experimental characterization data and electronic lab notebook (ELN) metadata into FAIR NeXus/HDF5 files. | Code/Lib |
+| [MomiPy](https://gitlab.gwdg.de/mathias-lab-public/momipy) | Python package for analyzing, calibrating, and visualizing time-resolved photoemission momentum microscopy data. | Code/Lib |
+| [peaks](https://github.com/phrgab/peaks) | Python toolkit for loading, analyzing, and visualizing electron spectroscopy data, particularly Angle-Resolved Photoemission Spectroscopy (ARPES). | Code/Lib |
