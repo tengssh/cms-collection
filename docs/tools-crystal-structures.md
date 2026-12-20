@@ -28,3 +28,5 @@ tags: ["Code/Lib", "App"]
 | [XtalOpt](https://github.com/xtalopt/XtalOpt) | Crystal structure prediction using a multi-objective variable-composition evolutionary algorithm for global optimization. | Code/Lib |
 | [PyDislocDyn](https://github.com/dblaschke-LANL/PyDislocDyn) | Python software suite for dislocation dynamics, continuum mechanics, and dislocation drag calculations across crystal symmetries. | Code/Lib |
 | [moyo](https://github.com/spglib/moyo) | Fast, robust library and Python interface (`moyopy`) for crystal symmetry analysis written in Rust. | Code/Lib |
+| [icet-sqs-gui](https://github.com/bracerino/icet-sqs-gui) | GUI for generation of special quasirandom structures (SQS) using the icet package, with an online [web app](https://icet-sqs.streamlit.app/). | Code/Lib, App |
+| [VoroTypes](https://github.com/VoroTop/VoroTypes) | Deterministic enumeration of all Voronoi cell topological types arising from infinitesimal perturbations of crystal structures. Generates VoroTop-compatible filter files for structural identification in atomistic simulations. | Code/Lib |
