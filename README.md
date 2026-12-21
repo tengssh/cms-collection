@@ -26,7 +26,7 @@ Given the rapidly evolving nature of this field, the proposed categories are des
 | Item (URL) | Description | Tags |
 | :--------- | :---------- | :--- |
 | [Materials structures & properties](./docs/data-exp-comp.md) | Experimental, computational, and hybrid databases for crystal structures, chemical spectra, and physical properties. | List, Data/Exp, Data/Comp, App |
-| [Potentials, basis sets & parameters](./docs/data-potentials-parameters.md) | Pseudopotentials, basis sets, exchange-correlation functionals, and interatomic potentials for atomistic simulations. | List, Data/Comp, Code/Lib, App |
+| [Potentials, basis sets & parameters](./docs/data-potentials-parameters.md) | Pseudopotentials, basis sets, exchange-correlation functionals, interatomic potentials, and reference benchmark databases for validating and parameterizing atomistic simulation methods. | List, Data/Comp, Code/Lib, App |
 | [Data infrastructure & ontologies](./docs/data-infrastructure.md) | Multidisciplinary data registries, repositories, domain ontologies, and metadata standards. | List, Data, Code/Lib, App |
 
 ## Computing & Workflows
