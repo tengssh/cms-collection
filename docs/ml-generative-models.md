@@ -54,3 +54,4 @@ tags: ["Code/ML", "Code/Lib", "Code/WF"]
 | [GLASS](https://github.com/henk789/glass) | All-atom crystal generation framework combining global latent autoencoding with slot-based set decoding and latent flow generative models. | Code/ML, Code/Lib |
 | [RFdiffusion](https://github.com/RosettaCommons/RFdiffusion) | Diffusion-based generative model for de novo protein structure and binder design. | Code/ML, Code/Lib |
 | [Boltz](https://github.com/jwohlwend/boltz) | Biomolecular interaction model for predicting 3D structures of proteins, nucleic acids, and ligand complexes. | Code/ML, Code/Lib |
+| [AtomMOF](https://github.com/nayoung10/AtomMOF) | All-atom flow matching Diffusion Transformer for MOF-adsorbate 3D crystal structure prediction with MLIP-guided Feynman-Kac steering. | Code/ML, Code/Lib |
