@@ -116,3 +116,5 @@ tags: ["Code/ML", "Code/Lib", "App"]
 | [ALIGNN](https://github.com/atomgptlab/alignn) | Atomistic Line Graph Neural Network framework for materials property prediction, force fields (ALIGNN-FF), and crystal structure prediction. | Code/ML, Code/Lib |
 | [mlip-3-gpu](https://github.com/Masvelll/mlip-3-gpu) | CUDA-accelerated MLIP-3 implementation for Moment Tensor Potential (MTP) training and molecular dynamics in LAMMPS. | Code/ML, Code/Lib |
 | [QHFlow2](https://github.com/seongsukim-ml/QHFlow2) | SO(2)-equivariant machine learning Hamiltonian framework predicting DFT Kohn–Sham Hamiltonians, electron densities, energies, and forces from molecular geometry. | Code/ML, Code/Lib |
+| [ALIGNN-BERT-TL-crystal](https://github.com/Jonathanlyj/ALIGNN-BERT-TL-crystal) | Hybrid LLM-GNN transfer learning framework combining ALIGNN and BERT/MatBERT embeddings for crystal materials property prediction. | Code/ML, Code/Lib |
+| [psiformer_torch](https://github.com/jorgemunozl/psiformer_torch) | PyTorch implementation of the PsiFormer self-attention neural network ansatz for ab initio quantum chemistry and electronic structure calculations. | Code/ML, Code/Sim |
