@@ -49,3 +49,4 @@ tags: ["Code/ML", "Code/Lib", "Code/WF", "App"]
 | [cuPotential](https://github.com/NVIDIA/cuPotential) | CUDA-X library and OpenMM plugin for GPU-accelerated computation of molecular interactions and force field potentials in atomistic simulations. | Code/Lib, Code/ML |
 | [crystALL](https://github.com/PhasesResearchLab/crystALL) | Data-driven crystal structure prediction and ergodic candidate ensemble discovery beyond the convex hull (`crystall-search` on PyPI). | Code/Lib, Code/ML |
 | [Caracal](https://github.com/Trebonius91/Caracal) | Ring polymer molecular dynamics (RPMD) and rate constant calculations on black-box and machine-learning potential energy surfaces. | Code/Lib, Code/ML |
+| [PHYSBO](https://github.com/issp-center-dev/PHYSBO) | Fast and scalable Bayesian optimization library for physics and materials science supporting single- and multi-objective optimization. | Code/Lib, Code/ML |
