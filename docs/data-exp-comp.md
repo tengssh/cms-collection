@@ -85,6 +85,7 @@ tags: ["Data/Exp", "Data/Comp", "App"]
 | [The QCML Dataset](https://doi.org/10.5281/zenodo.14288438) | Large-scale quantum chemistry reference dataset comprising 33.5 million DFT calculations and 14.7 billion semi-empirical calculations covering diverse molecular structures, electronic properties, and Hamiltonian matrices. | Data/Comp |
 | [QCell Dataset](https://doi.org/10.5281/zenodo.17234181) | Quantum-mechanical reference dataset of atomic structures, energies, forces, and electronic properties for diverse biomolecular fragments (lipids, carbohydrates, nucleic acids, and solvated ions) computed at the PBE0+MBD(-NL) level of theory. | Data/Comp |
 | [MMI Data Hub](https://mmi.charlotte.edu/) | Open-access platform by the MMI Lab at UNC Charlotte hosting computed crystal structure and property databases (RE–TM magnets, high energy materials, inorganic electrides, LEGO-xtal sp2 carbon, Ab-PXRD-Solver results) alongside web tools such as [EpNet Band Structures](https://github.com/MaterSim/EpNet-spd). | Data/Comp, App |
+| [Crystoria](https://zenodo.org/records/24772503) | Large-scale dataset of over 2.5 million representative inorganic crystal structures linking thermodynamic stability (formation energies and energy above hull) with dynamical stability (harmonic phonon frequencies and stability labels) for materials AI, spanning 89 elements and 208 space groups. | Data/Comp |
 
 ## Hybrid data
 
