@@ -24,3 +24,4 @@ tags: ["Code/ML", "Code/Lib", "Code/WF"]
 | [bayesaenet](https://github.com/farrisric/bayesaenet) | Benchmarking uncertainty quantification methods in machine learning interatomic potentials. | Code/ML, Code/Lib |
 | [Bgolearn](https://github.com/Bin-Cao/Bgolearn) | Bayesian optimization and active learning for materials discovery and design. | Code/ML, Code/WF |
 | [BayBE](https://github.com/emdgroup/baybe) | Bayesian optimization and experimental design toolbox with specialized features for chemistry and materials science. | Code/ML, Code/Lib |
+| [PHYSBO](https://github.com/issp-center-dev/PHYSBO) | Fast and scalable Bayesian optimization library for physics and materials science supporting single- and multi-objective optimization. | Code/ML, Code/Lib |
