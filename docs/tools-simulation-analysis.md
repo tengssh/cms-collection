@@ -1,7 +1,7 @@
 ---
 name: Simulation analysis
 description: Atomistic simulation toolkits, post-processing utilities, electronic structure analysis, and property calculation libraries.
-tags: ["Code/Lib", "Code/Sim", "App"]
+tags: ["Code/Lib", "Code/Sim", "Code/ML", "Code/WF", "App", "Data"]
 ---
 
 ## Simulation analysis

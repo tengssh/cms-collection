@@ -26,14 +26,14 @@ Given the rapidly evolving nature of this field, the proposed categories are des
 | Item (URL) | Description | Tags |
 | :--------- | :---------- | :--- |
 | [Materials structures & properties](./docs/data-exp-comp.md) | Experimental, computational, and hybrid databases for crystal structures, chemical spectra, and physical properties. | List, Data/Exp, Data/Comp, App |
-| [Potentials, basis sets & parameters](./docs/data-potentials-parameters.md) | Pseudopotentials, basis sets, exchange-correlation functionals, interatomic potentials, and reference benchmark databases for validating and parameterizing atomistic simulation methods. | List, Data/Comp, Code/Lib, App |
+| [Potentials, basis sets & parameters](./docs/data-potentials-parameters.md) | Pseudopotentials, basis sets, exchange-correlation functionals, interatomic potentials, and reference benchmark databases for validating and parameterizing atomistic simulation methods. | List, Data/Comp, Code/Lib, Code/ML, App |
 | [Data infrastructure & ontologies](./docs/data-infrastructure.md) | Multidisciplinary data registries, repositories, domain ontologies, and metadata standards. | List, Data, Code/Lib, App |
 
 ## Computing & Workflows
 
 | Item (URL) | Description | Tags |
 | :--------- | :---------- | :--- |
-| [Multiscale & Multiphysics](./docs/sim-multiscale-multiphysics.md) | Software packages, tools, and platforms for multiscale and multiphysics materials modeling and simulation. | List, Code/Sim, Code/WF, Code/Lib, Code/ML, App |
+| [Multiscale & Multiphysics](./docs/sim-multiscale-multiphysics.md) | Software packages, tools, and platforms for multiscale and multiphysics materials modeling and simulation. | List, Code/Sim, Code/WF, Code/Lib, Code/ML, App, Edu |
 | [Integrated workflows](./docs/wf-toolkits.md) | Integrated workflows and management tools for materials science research. | List, Code/WF, Code/Sim, Code/ML, App |
 
 ## Machine Learning
@@ -52,7 +52,7 @@ Given the rapidly evolving nature of this field, the proposed categories are des
 | :--------- | :---------- | :--- |
 | [Crystal structures](./docs/tools-crystal-structures.md) | Generation, transformation, analysis, and visualization tools for crystal structures and periodic systems. | List, Code/Lib, App |
 | [Molecular structures](./docs/tools-molecular-structures.md) | Modeling, packing, coarse-graining, and 3D visualization tools for molecular systems and trajectories. | List, Code/Lib, App |
-| [Simulation analysis](./docs/tools-simulation-analysis.md) | Atomistic simulation toolkits, post-processing utilities, electronic structure analysis, and property calculation libraries. | List, Code/Lib, Code/Sim, App |
+| [Simulation analysis](./docs/tools-simulation-analysis.md) | Atomistic simulation toolkits, post-processing utilities, electronic structure analysis, and property calculation libraries. | List, Code/Lib, Code/Sim, Code/ML, Code/WF, App, Data |
 | [Experimental analysis](./docs/tools-experimental-analysis.md) | Data processing, reconstruction, fitting, and visualization tools for experimental characterization. | List, Code/Lib, App |
 
 ## OCW

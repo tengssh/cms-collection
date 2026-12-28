@@ -1,7 +1,7 @@
 ---
 name: Multiscale & Multiphysics
 description: Software packages, tools, and platforms for multiscale and multiphysics materials modeling and simulation.
-tags: ["Code/Sim", "Code/WF", "Code/Lib", "Code/ML", "App"]
+tags: ["Code/Sim", "Code/WF", "Code/Lib", "Code/ML", "App", "Edu"]
 ---
 
 ## Multiscale & Multiphysics

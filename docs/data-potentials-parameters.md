@@ -1,7 +1,7 @@
 ---
 name: Potentials, basis sets & parameters
 description: Pseudopotentials, basis sets, exchange-correlation functionals, interatomic potentials, and reference benchmark databases for validating and parameterizing atomistic simulation methods.
-tags: ["Data/Comp", "Code/Lib", "App"]
+tags: ["Data/Comp", "Code/Lib", "Code/ML", "App"]
 ---
 
 ## Potentials, basis sets & parameters
