@@ -19,6 +19,7 @@ tags: ["Data/Comp", "Code/Lib", "App"]
 | [DM21](https://github.com/google-deepmind/deepmind-research/tree/master/density_functional_approximation_dm21) | Neural network exchange-correlation functionals addressing fractional electron and spin errors, with PySCF integration. | Data/Comp, Code/Lib, Code/ML |
 | [GauXC](https://github.com/wavefunction91/GauXC) | Evaluation of exchange-correlation and exact-exchange quantities in Gaussian basis set Kohn-Sham DFT on heterogeneous architectures. | Data/Comp, Code/Lib |
 | [Skala](https://github.com/microsoft/skala) | Neural network exchange-correlation functional predicting energies from electron density features, with PySCF, GPU4PySCF, and ASE interfaces. | Data/Comp, Code/Lib, Code/ML |
+| [libvdwxc](https://gitlab.com/libvdwxc/libvdwxc/) | Library for evaluating energy and potential of non-local van der Waals exchange-correlation functionals from the vdW-DF family for density-functional theory (DFT) codes. | Data/Comp, Code/Lib |
 
 ## Benchmark databases
 
