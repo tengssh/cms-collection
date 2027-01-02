@@ -30,3 +30,4 @@ tags: ["Code/Lib", "App"]
 | [moyo](https://github.com/spglib/moyo) | Fast, robust library and Python interface (`moyopy`) for crystal symmetry analysis written in Rust. | Code/Lib |
 | [icet-sqs-gui](https://github.com/bracerino/icet-sqs-gui) | GUI for generation of special quasirandom structures (SQS) using the icet package, with an online [web app](https://icet-sqs.streamlit.app/). | Code/Lib, App |
 | [VoroTypes](https://github.com/VoroTop/VoroTypes) | Deterministic enumeration of all Voronoi cell topological types arising from infinitesimal perturbations of crystal structures. Generates VoroTop-compatible filter files for structural identification in atomistic simulations. | Code/Lib |
+| [xtalmet](https://github.com/WMD-group/xtalmet) | Python package providing distance functions for comparing crystal structures and evaluation metrics (validity, stability, uniqueness, and novelty) for crystal generation. | Code/Lib |
